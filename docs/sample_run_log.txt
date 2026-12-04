@@ -1,0 +1,48 @@
+2026-12-04 07:00:15,065 | INFO | Connected to source (attempt 1)
+2026-12-04 07:00:15,473 | INFO | source ok, orders = 1500
+2026-12-04 07:00:16,018 | INFO | Connected to warehouse (attempt 1)
+2026-12-04 07:00:16,021 | INFO | warehouse ok, database = retail_dw
+2026-12-04 07:03:12,645 | INFO | === Pipeline run started (cutoff 2026-12-04T06:03:12.645226+00:00) ===
+2026-12-04 07:03:12,954 | INFO | Connected to warehouse (attempt 1)
+2026-12-04 07:03:16,790 | INFO | Connected to source (attempt 1)
+2026-12-04 07:03:18,277 | INFO | categories | mode=full | rows read=8 | rows loaded=8 | 1.5s | watermark=n/a
+2026-12-04 07:03:20,047 | INFO | customers | mode=full | rows read=310 | rows loaded=310 | 1.8s | watermark=n/a
+2026-12-04 07:03:21,732 | INFO | addresses | mode=full | rows read=465 | rows loaded=465 | 1.7s | watermark=n/a
+2026-12-04 07:03:22,841 | INFO | products | mode=full | rows read=48 | rows loaded=48 | 1.1s | watermark=n/a
+2026-12-04 07:03:26,943 | INFO | orders | mode=incremental | rows read=1500 | rows loaded=1500 | 4.1s | watermark=2026-11-23 04:26:23.138557+00:00
+2026-12-04 07:03:27,159 | WARNING | order_items: 15 rows have updated_at after the run start and were skipped
+2026-12-04 07:03:32,060 | INFO | order_items | mode=incremental | rows read=3636 | rows loaded=3636 | 5.1s | watermark=2026-11-23 10:00:00+00:00
+2026-12-04 07:03:35,884 | INFO | payments | mode=incremental | rows read=1583 | rows loaded=1583 | 3.8s | watermark=2026-11-23 04:27:23.138557+00:00
+2026-12-04 07:03:36,176 | INFO | === Pipeline run finished: OK ===
+2026-12-04 07:04:42,275 | INFO | === Pipeline run started (cutoff 2026-12-04T06:04:42.275093+00:00) ===
+2026-12-04 07:04:42,533 | INFO | Connected to warehouse (attempt 1)
+2026-12-04 07:04:45,215 | INFO | Connected to source (attempt 1)
+2026-12-04 07:04:46,308 | INFO | categories | mode=full | rows read=8 | rows loaded=8 | 1.1s | watermark=n/a
+2026-12-04 07:04:47,938 | INFO | customers | mode=full | rows read=310 | rows loaded=310 | 1.6s | watermark=n/a
+2026-12-04 07:04:49,177 | INFO | addresses | mode=full | rows read=465 | rows loaded=465 | 1.2s | watermark=n/a
+2026-12-04 07:04:50,076 | INFO | products | mode=full | rows read=48 | rows loaded=48 | 0.9s | watermark=n/a
+2026-12-04 07:04:51,197 | INFO | orders | mode=incremental | rows read=10 | rows loaded=10 | 1.1s | watermark=2026-11-23 04:26:23.138557+00:00
+2026-12-04 07:04:51,402 | WARNING | order_items: 15 rows have updated_at after the run start and were skipped
+2026-12-04 07:04:52,505 | INFO | order_items | mode=incremental | rows read=10 | rows loaded=10 | 1.3s | watermark=2026-11-23 10:00:00+00:00
+2026-12-04 07:04:53,536 | INFO | payments | mode=incremental | rows read=10 | rows loaded=10 | 1.0s | watermark=2026-11-23 04:27:23.138557+00:00
+2026-12-04 07:04:53,689 | INFO | === Pipeline run finished: OK ===
+2026-12-04 07:10:15,082 | INFO | === Pipeline run started (cutoff 2026-12-04T06:10:15.082376+00:00) ===
+2026-12-04 07:10:15,383 | INFO | Connected to warehouse (attempt 1)
+2026-12-04 07:10:17,279 | WARNING | Could not connect to source (attempt 1 of 3): FATAL:  password authentication failed for user "<hidden>"
+2026-12-04 07:10:24,029 | WARNING | Could not connect to source (attempt 2 of 3): FATAL:  password authentication failed for user "<hidden>"
+2026-12-04 07:10:30,821 | WARNING | Could not connect to source (attempt 3 of 3): FATAL:  password authentication failed for user "<hidden>"
+2026-12-04 07:10:30,822 | ERROR | Giving up on source after 3 attempts
+2026-12-04 07:10:30,823 | ERROR | Run aborted: FATAL:  password authentication failed for user "<hidden>"
+2026-12-04 07:10:30,824 | INFO | === Pipeline run finished: ABORTED ===
+2026-12-04 07:11:25,404 | INFO | === Pipeline run started (cutoff 2026-12-04T06:11:25.404673+00:00) ===
+2026-12-04 07:11:25,847 | INFO | Connected to warehouse (attempt 1)
+2026-12-04 07:11:28,710 | INFO | Connected to source (attempt 1)
+2026-12-04 07:11:30,005 | INFO | categories | mode=full | rows read=8 | rows loaded=8 | 1.3s | watermark=n/a
+2026-12-04 07:11:31,777 | INFO | customers | mode=full | rows read=310 | rows loaded=310 | 1.8s | watermark=n/a
+2026-12-04 07:11:33,495 | INFO | addresses | mode=full | rows read=465 | rows loaded=465 | 1.7s | watermark=n/a
+2026-12-04 07:11:34,565 | INFO | products | mode=full | rows read=48 | rows loaded=48 | 1.1s | watermark=n/a
+2026-12-04 07:11:35,925 | INFO | orders | mode=incremental | rows read=10 | rows loaded=10 | 1.4s | watermark=2026-11-23 04:26:23.138557+00:00
+2026-12-04 07:11:36,159 | WARNING | order_items: 15 rows have updated_at after the run start and were skipped
+2026-12-04 07:11:37,152 | INFO | order_items | mode=incremental | rows read=10 | rows loaded=10 | 1.2s | watermark=2026-11-23 10:00:00+00:00
+2026-12-04 07:11:38,388 | INFO | payments | mode=incremental | rows read=10 | rows loaded=10 | 1.2s | watermark=2026-11-23 04:27:23.138557+00:00
+2026-12-04 07:11:38,580 | INFO | === Pipeline run finished: OK ===

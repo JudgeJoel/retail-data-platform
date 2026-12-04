@@ -77,10 +77,10 @@ def main():
                     run_table(src, wh_engine, table, pk, mode, run_start, log)
                 except Exception as exc:
                     src.rollback()
-                    log.error("FAILED %s: %s", table, str(exc).splitlines()[0])
+                    log.error("FAILED %s: %s", table, db.short_error(exc))
                     failures.append(table)
     except Exception as exc:
-        log.error("Run aborted: %s", str(exc).splitlines()[0])
+        log.error("Run aborted: %s", db.short_error(exc))
         log.info("=== Pipeline run finished: ABORTED ===")
         sys.exit(1)
 
