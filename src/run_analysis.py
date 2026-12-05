@@ -17,7 +17,7 @@ with db.warehouse_engine().connect() as conn:
         if wanted and number != wanted:
             continue
 
-        result = conn.exec_driver_sql("-- QUERY " + part)
+        result = conn.exec_driver_sql(("-- QUERY " + part).replace("%", "%%"))
         rows = result.fetchall()
         limit = None if wanted else 12
         shown = rows if limit is None else rows[:limit]
