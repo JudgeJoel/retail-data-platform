@@ -16,7 +16,7 @@ The source database is read-only. All writes go to the local warehouse (`retail_
 
 ## Extraction option: Python
 
-I chose Python (pandas, SQLAlchemy, psycopg2) instead of Airbyte.
+I chose Python (SQLAlchemy and psycopg2) instead of Airbyte.
 
 **Why:** Watermarks, idempotent upserts, chunked reads, retries and logging are behaviours that have to be built in code. Using Python gave me full control over each one and let me see exactly how it works. A tool like Airbyte would have handled most of this through configuration, and I wanted to understand the mechanics first.
 
